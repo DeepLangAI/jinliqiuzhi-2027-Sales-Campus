@@ -1,7 +1,1246 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216501,
+      "title": "禽料销售员",
+      "company": "宾阳海大公司",
+      "brand": "宾阳海大公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lrljh2tRL33lyABt3PKCC.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://haid1.zhiye.com/social/detail?jobAdId=63734c47-e842-4500-8096-6b48889a5d27",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "销售专员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "动物生产类",
+        "饲料工程"
+      ],
+      "graduation_requirement": "本科动科动医，饲料相关专业应届毕业生，优秀大专生，退伍军人，从事过饲料、禽料等相关工作经验优先。",
+      "major_requirement": "本科动科动医，饲料相关专业应届毕业生，优秀大专生，退伍军人，从事过饲料、禽料等相关工作经验优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "开车"
+      ],
+      "posted_at": "2026-12-18T10:15:40",
+      "first_seen_at": "2026-12-18T21:18:51.643545",
+      "last_seen_at": "2026-12-18T21:20:16.841176"
+    },
+    {
+      "id": 1215666,
+      "title": "2027届医药信息沟通专员-镇痛麻醉-广州2",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/148744#/job/0ef53b6c-a9f4-40cb-82ad-8307df465aef",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "医疗销售",
+      "category_l3": "医药代表",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学"
+      ],
+      "graduation_requirement": "2027届医药信息沟通专员-镇痛麻醉-广州2",
+      "major_requirement": "医药类、生物化工类、医药市场营销类相关专业优先考虑；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T10:06:56",
+      "first_seen_at": "2026-12-18T19:39:41.670323",
+      "last_seen_at": "2026-12-18T19:41:24.153386"
+    },
+    {
+      "id": 1215667,
+      "title": "2027届医药信息沟通专员-镇痛麻醉-长沙",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/148744#/job/044a18fb-fb1e-4d32-8797-1b6422385c50",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "医疗销售",
+      "category_l3": "医药代表",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学"
+      ],
+      "graduation_requirement": "2027届医药信息沟通专员-镇痛麻醉-长沙",
+      "major_requirement": "本科及以上学历，医药类、生物化工类、医药市场营销类相关专业优先考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T09:49:15",
+      "first_seen_at": "2026-12-18T19:39:41.670323",
+      "last_seen_at": "2026-12-18T19:41:16.420098"
+    },
+    {
+      "id": 1216593,
+      "title": "商务经理",
+      "company": "豪迈集团",
+      "brand": "豪迈集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://himile1.zhiye.com/campus/detail?jobAdId=ee098bb8-e78c-4dba-8535-32ca9a1b5e5f",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": "商务经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械设计制造及其自动化"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "机械设计制造及其自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T08:56:59",
+      "first_seen_at": "2026-12-18T21:28:42.841111",
+      "last_seen_at": "2026-12-18T21:30:15.538765"
+    },
+    {
+      "id": 1216532,
+      "title": "商务经理",
+      "company": "豪迈科技",
+      "brand": "豪迈科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://himile.zhiye.com/campus/detail?jobAdId=ee098bb8-e78c-4dba-8535-32ca9a1b5e5f",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "客户经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械设计制造及其自动化"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "机械设计制造及其自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T08:56:59",
+      "first_seen_at": "2026-12-18T21:22:36.918031",
+      "last_seen_at": "2026-12-18T21:28:41.168711"
+    },
+    {
+      "id": 1216055,
+      "title": "食品销售管培生(J17387)",
+      "company": "江西正大卜蜂食品有限公司",
+      "brand": "江西正大卜蜂食品",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/18h1Ub3OHMoz1Vmp1skSWEu.svg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://cpgroup.zhiye.com/social/detail?jobAdId=5e91b4c9-fc68-4551-b413-be76c5dc678d",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "渠道销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-18T07:26:03",
+      "first_seen_at": "2026-12-18T20:32:50.000994",
+      "last_seen_at": "2026-12-18T20:34:07.660835"
+    },
+    {
+      "id": 1215046,
+      "title": "伊利2027届校招-销售（婴幼儿辽宁）",
+      "company": "伊利股份",
+      "brand": "伊利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=538802",
+      "status": "open",
+      "cities": [
+        "沈阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "沈阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "生物工程",
+        "护理学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "伊利2027届校招-销售（婴幼儿辽宁）\n本科及以上学历，2027年应届毕业生，专业不限，市场营销、工商管理、经济贸易等相关专业优先；",
+      "major_requirement": "专业不限，市场营销、工商管理、经济贸易等相关专业优先；销售类专业不限，营养类医学、护理学、营养学、食品工程、生物工程等相关专业",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET4"
+      ],
+      "posted_at": "2026-12-18T06:54:30",
+      "first_seen_at": "2026-12-18T19:01:02.042535",
+      "last_seen_at": "2026-12-18T19:04:18.802648"
+    },
+    {
+      "id": 1215047,
+      "title": "伊利2027届校招-销售（婴幼儿山西）",
+      "company": "伊利股份",
+      "brand": "伊利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=538909",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "渠道销售",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "生物工程",
+        "护理学",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "伊利2027届校招-销售（婴幼儿山西）\n本科及以上学历，2027年应届毕业生，专业不限，市场营销、工商管理、经济贸易等相关专业优先；",
+      "major_requirement": "专业不限，市场营销、工商管理、经济贸易等相关专业优先；\n销售类专业不限，营养类医学、护理学、营养学、食品工程、生物工程等相关专业",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET4"
+      ],
+      "posted_at": "2026-12-18T06:46:21",
+      "first_seen_at": "2026-12-18T19:01:02.042535",
+      "last_seen_at": "2026-12-18T19:04:26.160811"
+    },
+    {
+      "id": 1216293,
+      "title": "【27届】销售经理",
+      "company": "软通动力",
+      "brand": "软通动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3pCiVE3Pcctc3ETNxh3llmop.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://career.isoftstone.com/talent/htmls/xiaozhaozhiweixiangqing/index.html?id=P26121610520100001&recruitType=1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "客户经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类",
+        "市场营销"
+      ],
+      "graduation_requirement": "【27届】销售经理",
+      "major_requirement": "本科及以上学历，专业不限，计算机、通信、市场营销等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校/应届",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达",
+        "商务谈判",
+        "资源整合能力"
+      ],
+      "posted_at": "2026-12-18T03:24:33",
+      "first_seen_at": "2026-12-18T20:56:22.032278",
+      "last_seen_at": "2026-12-18T21:11:10.833487"
+    },
+    {
+      "id": 1215062,
+      "title": "产险内蒙古2027届销售管培生(J22455)",
+      "company": "阳光保险",
+      "brand": "阳光保险",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e9bc30b15cc92f1c8cb7662092b8c1896add491f7ed64151419a88b5ee7c99df.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sunzhaopin.sinosig.com/campus/detail?jobAdId=5458c580-d5dd-4de0-bece-bba2e63cac53",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "金融销售",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "精算学",
+        "法律英语",
+        "数学类",
+        "统计学类",
+        "工程力学",
+        "车辆工程",
+        "能源动力类",
+        "计算机类",
+        "交通运输",
+        "农学",
+        "医学",
+        "市场营销"
+      ],
+      "graduation_requirement": "产险内蒙古2027届销售管培生(J22455)\n学历要求：2027年应届毕业生，本科及以上学历；",
+      "major_requirement": "专业要求：保险、金融、经济、精算、数学、统计、法律、市场营销、财务、计算机、车辆工程、交通运输、能源动力、工程力学、机械制造、医学、农学等专业领域拥有良好的教育背景和学习能力；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T03:20:19",
+      "first_seen_at": "2026-12-18T19:05:04.878925",
+      "last_seen_at": "2026-12-18T19:58:37.915327"
+    },
+    {
+      "id": 1215546,
+      "title": "2026科研销售工程师-深圳",
+      "company": "赛业生物",
+      "brand": "赛业生物",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9srZI2zrGpC4cDp4o1ngRzt.ico",
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/cyagen/100174#/job/96e5e27f-d4ad-429a-b445-256e7e500619",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "销售工程师",
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物技术",
+        "生物工程",
+        "基础医学",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "2026科研销售工程师-深圳\n有同行业同类职位1年以上工作经验者优先，或优秀的应届毕业生。",
+      "major_requirement": "生物技术、生物工程、基础医学等生物医药相关专业本科以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有同行业同类职位1年以上工作经验者优先，或优秀的应届毕业生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "细胞生物学、分子生物学或转基因/基因敲除模式动物相关的背景知识",
+        "人际沟通能力"
+      ],
+      "posted_at": "2026-12-18T01:45:06",
+      "first_seen_at": "2026-12-18T19:28:38.161066",
+      "last_seen_at": "2026-12-18T19:30:20.971273"
+    },
+    {
+      "id": 1215689,
+      "title": "销售管培生（充电桩）",
+      "company": "盈峰环境",
+      "brand": "盈峰环境",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2GVAUHNqF8z14Wh6h47qrKI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/inforeenviro/182015#/job/2830b8c3-1a2f-42df-ab02-2789db6487a5",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "销售专员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8,
+      "salary_max": 14,
+      "skills": [
+        "市场调研与分析"
+      ],
+      "posted_at": "2026-12-18T01:18:25",
+      "first_seen_at": "2026-12-18T19:43:18.763803",
+      "last_seen_at": "2026-12-18T19:44:13.558986"
+    },
+    {
+      "id": 1215083,
+      "title": "海外发展体系-销售工程师-2027届校园招聘  (J17475)",
+      "company": "北京北方华创微电子装备有限公司",
+      "brand": "北京北方华创微电子装备",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DzAvZqMRWq3IpnBb2biTJ8.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://career.naura.com/social/detail?jobAdId=553429d7-6a8f-4ac1-8e27-6a90a5c402ec",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "外贸销售",
+      "category_l3": "海外销售",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "海外发展体系-销售工程师-2027届校园招聘  (J17475)\n理工科专业背景，统招硕士研究生学历应届毕业生，未来会base海外地区；",
+      "major_requirement": "理工科专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产业视野",
+        "信息收集分析能力",
+        "价值谈判与战略共赢能力"
+      ],
+      "posted_at": "2026-12-18T01:16:18",
+      "first_seen_at": "2026-12-18T19:05:44.444504",
+      "last_seen_at": "2026-12-18T19:07:24.193682"
+    },
+    {
+      "id": 1215521,
+      "title": "校招-蔚来顾问-临海",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7720545173944682803/detail",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "汽车销售",
+      "category_l3": "汽车销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-蔚来顾问-临海\n2027届应届毕业生，大专及以上学历；\n本岗位将邀请您提前参与带薪实习体验，快人一步，融入NIO，表现优异者可直发校招正式Offer！",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C2及以上驾照",
+        "驾驶技术熟练",
+        "数据分析能力",
+        "逻辑分析能力",
+        "沟通能力",
+        "谈判能力"
+      ],
+      "posted_at": "2026-12-17T23:41:44.228000",
+      "first_seen_at": "2026-12-18T19:25:50.832829",
+      "last_seen_at": "2026-12-18T19:27:12.403099"
+    },
+    {
+      "id": 1215502,
+      "title": "校招-蔚来顾问-临海",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7720545173944682803/detail",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "汽车销售",
+      "category_l3": "汽车销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-蔚来顾问-临海\n2027届应届毕业生，大专及以上学历；\n本岗位将邀请您提前参与带薪实习体验，快人一步，融入NIO，表现优异者可直发校招正式Offer！",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C2及以上驾照",
+        "驾驶技术熟练",
+        "数据分析能力",
+        "逻辑分析能力",
+        "沟通能力",
+        "谈判能力"
+      ],
+      "posted_at": "2026-12-17T23:41:44.228000",
+      "first_seen_at": "2026-12-18T19:24:56.046371",
+      "last_seen_at": "2026-12-18T19:28:13.653908"
+    },
+    {
+      "id": 1215520,
+      "title": "校招-蔚来顾问-天台",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7720545477176150282/detail",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "汽车销售",
+      "category_l3": "汽车销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届应届毕业生，大专及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C2及以上驾照",
+        "驾驶技术",
+        "数据分析能力",
+        "逻辑分析能力",
+        "沟通能力",
+        "谈判能力"
+      ],
+      "posted_at": "2026-12-17T23:40:57.965000",
+      "first_seen_at": "2026-12-18T19:25:50.832829",
+      "last_seen_at": "2026-12-18T19:27:05.900969"
+    },
+    {
+      "id": 1215501,
+      "title": "校招-蔚来顾问-天台",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7720545477176150282/detail",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "汽车销售",
+      "category_l3": "汽车销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-蔚来顾问-天台\n2027届应届毕业生，大专及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C2及以上驾照",
+        "驾驶技术熟练",
+        "数据分析能力",
+        "逻辑分析能力",
+        "沟通能力",
+        "谈判能力",
+        "自我管理能力",
+        "自我学习能力"
+      ],
+      "posted_at": "2026-12-17T23:40:57.965000",
+      "first_seen_at": "2026-12-18T19:24:56.046371",
+      "last_seen_at": "2026-12-18T19:28:14.814818"
+    },
+    {
+      "id": 1215523,
+      "title": "校招-蔚来顾问-温岭",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7720543429018011913/detail",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "汽车销售",
+      "category_l3": "汽车销售",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-蔚来顾问-温岭\n2027届应届毕业生，大专及以上学历；\n本岗位将邀请您提前参与带薪实习体验，快人一步，融入NIO，表现优异者可直发校招正式Offer！",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C2及以上驾照",
+        "驾驶技术熟练",
+        "数据分析能力",
+        "逻辑分析能力",
+        "沟通能力",
+        "谈判能力",
+        "自我管理",
+        "自我学习能力"
+      ],
+      "posted_at": "2026-12-17T23:39:32.320000",
+      "first_seen_at": "2026-12-18T19:25:50.832829",
+      "last_seen_at": "2026-12-18T19:27:19.571625"
+    },
+    {
+      "id": 1215146,
+      "title": "营销业务员",
+      "company": "天津港集装箱码头有限公司",
+      "brand": "天津港集装箱码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EiKia4kphtb4xyrhH1N2N9z.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231932318648895510",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "集装箱码头商务工作知识",
+        "客户服务知识",
+        "客户关系管理知识",
+        "集装箱知识",
+        "网络知识",
+        "解决问题",
+        "人际沟通",
+        "信息采集",
+        "时间管理",
+        "外语",
+        "计算机应用"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:06:40.458132",
+      "last_seen_at": "2026-12-18T19:07:17.118922"
+    },
+    {
+      "id": 1215144,
+      "title": "综合业务员",
+      "company": "天津港集装箱码头有限公司",
+      "brand": "天津港集装箱码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EiKia4kphtb4xyrhH1N2N9z.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231933264665774102",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "工学",
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科以上学历，营销类、管理类、工学类专业或其他相关专业毕业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字表达能力",
+        "综合分析能力",
+        "市场分析及判断能力",
+        "各种办公软件"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:06:40.458132",
+      "last_seen_at": "2026-12-18T19:07:31.299996"
+    },
+    {
+      "id": 1215122,
+      "title": "营销业务员",
+      "company": "天津港集装箱码头有限公司",
+      "brand": "天津港集装箱码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EiKia4kphtb4xyrhH1N2N9z.png",
+      "company_tags": [
+        "soe",
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231932318648895510",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "集装箱码头商务工作知识",
+        "客户服务知识",
+        "客户关系管理知识",
+        "集装箱知识",
+        "网络知识",
+        "解决问题",
+        "人际沟通",
+        "信息采集",
+        "时间管理",
+        "外语",
+        "计算机应用"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:05:58.256159",
+      "last_seen_at": "2026-12-18T19:17:23.621022"
+    },
+    {
+      "id": 1215120,
+      "title": "综合业务员",
+      "company": "天津港集装箱码头有限公司",
+      "brand": "天津港集装箱码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EiKia4kphtb4xyrhH1N2N9z.png",
+      "company_tags": [
+        "soe",
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231933264665774102",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "工学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科以上学历，营销类、管理类、工学类专业或其他相关专业毕业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "市场分析及判断能力",
+        "文字表达能力",
+        "综合分析能力",
+        "组织协调能力",
+        "沟通及表达能力",
+        "口头表达能力",
+        "团队协作能力"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:05:58.256159",
+      "last_seen_at": "2026-12-18T19:17:36.645472"
+    },
     {
       "id": 1213668,
       "title": "业务类优才储备（开封区域）",
@@ -47,7 +1286,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:10:46",
       "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-17T19:24:17.305379"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1213626,
@@ -94,7 +1333,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:10:46",
       "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-17T19:22:19.485416"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1213669,
@@ -141,7 +1380,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:09:16",
       "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-17T19:24:10.224621"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1213627,
@@ -188,7 +1427,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:09:16",
       "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-17T19:22:27.317604"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1214455,
@@ -239,7 +1478,7 @@
       ],
       "posted_at": "2026-12-17T04:06:47",
       "first_seen_at": "2026-12-17T20:23:02.359746",
-      "last_seen_at": "2026-12-17T20:24:04.049422"
+      "last_seen_at": "2026-12-18T20:32:50.000994"
     },
     {
       "id": 1214065,
@@ -286,7 +1525,7 @@
       "skills": [],
       "posted_at": "2026-12-17T02:24:57",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-17T19:47:13.776556"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1213166,
@@ -341,7 +1580,7 @@
       ],
       "posted_at": "2026-12-17T00:41:05",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-17T19:07:23.868599"
+      "last_seen_at": "2026-12-18T19:06:23.530725"
     },
     {
       "id": 1213170,
@@ -398,7 +1637,7 @@
       ],
       "posted_at": "2026-12-17T00:38:27",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-17T19:07:26.533002"
+      "last_seen_at": "2026-12-18T19:06:23.530725"
     },
     {
       "id": 1214272,
@@ -456,7 +1695,7 @@
       ],
       "posted_at": "2026-12-17T00:00:00",
       "first_seen_at": "2026-12-17T20:01:52.562253",
-      "last_seen_at": "2026-12-17T20:03:14.594182"
+      "last_seen_at": "2026-12-18T20:07:20.624642"
     },
     {
       "id": 1214050,
@@ -518,7 +1757,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-17T19:58:22.673671"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1212233,
@@ -570,7 +1809,7 @@
       ],
       "posted_at": "2026-12-16T09:47:20",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1211646,
@@ -636,7 +1875,7 @@
       "skills": [],
       "posted_at": "2026-12-16T09:45:05",
       "first_seen_at": "2026-12-16T19:39:41.566541",
-      "last_seen_at": "2026-12-17T19:37:53.326138"
+      "last_seen_at": "2026-12-18T19:39:41.670323"
     },
     {
       "id": 1211644,
@@ -698,7 +1937,7 @@
       ],
       "posted_at": "2026-12-16T09:45:05",
       "first_seen_at": "2026-12-16T19:38:26.240900",
-      "last_seen_at": "2026-12-17T19:35:55.981662"
+      "last_seen_at": "2026-12-18T19:38:42.964177"
     },
     {
       "id": 1212215,
@@ -756,7 +1995,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1212932,
@@ -808,7 +2047,7 @@
       "skills": [],
       "posted_at": "2026-12-16T08:23:09",
       "first_seen_at": "2026-12-16T22:10:51.150405",
-      "last_seen_at": "2026-12-17T22:08:39.907423"
+      "last_seen_at": "2026-12-18T22:18:31.408191"
     },
     {
       "id": 1212251,
@@ -857,7 +2096,7 @@
       ],
       "posted_at": "2026-12-16T07:25:53",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1211647,
@@ -911,61 +2150,7 @@
       "skills": [],
       "posted_at": "2026-12-16T07:21:33",
       "first_seen_at": "2026-12-16T19:39:41.566541",
-      "last_seen_at": "2026-12-17T19:37:53.326138"
-    },
-    {
-      "id": 1211645,
-      "title": "BBU影像自免—医药信息沟通专员-上海",
-      "company": "恒瑞医药",
-      "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/275c90f9-dd61-4020-9bf3-ff7c25cba4df",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "药学",
-        "市场营销"
-      ],
-      "graduation_requirement": "2027届本科及以上毕业生，医药、药学、市场营销及相关专业；",
-      "major_requirement": "医药、药学、市场营销及相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T07:21:33",
-      "first_seen_at": "2026-12-16T19:38:26.240900",
-      "last_seen_at": "2026-12-17T19:35:55.981662"
+      "last_seen_at": "2026-12-18T19:39:41.670323"
     },
     {
       "id": 1212253,
@@ -1014,7 +2199,7 @@
       ],
       "posted_at": "2026-12-16T06:53:15",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1212252,
@@ -1063,7 +2248,7 @@
       ],
       "posted_at": "2026-12-16T06:53:15",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1213243,
@@ -1113,7 +2298,7 @@
       "skills": [],
       "posted_at": "2026-12-16T06:16:43",
       "first_seen_at": "2026-12-17T19:08:40.845823",
-      "last_seen_at": "2026-12-17T19:09:06.175103"
+      "last_seen_at": "2026-12-18T19:14:39.573828"
     },
     {
       "id": 1212984,
@@ -1199,7 +2384,7 @@
       ],
       "posted_at": "2026-12-16T03:35:24",
       "first_seen_at": "2026-12-16T22:26:28.567758",
-      "last_seen_at": "2026-12-17T22:24:50.742021"
+      "last_seen_at": "2026-12-18T22:36:35.053745"
     },
     {
       "id": 1212613,
@@ -1261,7 +2446,7 @@
       ],
       "posted_at": "2026-12-16T02:45:44",
       "first_seen_at": "2026-12-16T20:59:29.286500",
-      "last_seen_at": "2026-12-17T20:58:49.486833"
+      "last_seen_at": "2026-12-18T21:03:32.784776"
     },
     {
       "id": 1212312,
@@ -1311,7 +2496,7 @@
       ],
       "posted_at": "2026-12-16T00:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1212288,
@@ -1370,7 +2555,7 @@
       ],
       "posted_at": "2026-12-15T11:29:10",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1210158,
@@ -1425,7 +2610,7 @@
       "skills": [],
       "posted_at": "2026-12-15T09:23:14",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1208693,
@@ -1482,7 +2667,7 @@
       ],
       "posted_at": "2026-12-15T01:40:13",
       "first_seen_at": "2026-12-15T19:11:37.668974",
-      "last_seen_at": "2026-12-17T19:11:21.195672"
+      "last_seen_at": "2026-12-18T19:11:27.651461"
     },
     {
       "id": 1210570,
@@ -1530,7 +2715,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1209367,
@@ -1581,7 +2766,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1209085,
@@ -1632,7 +2817,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1208631,
@@ -1693,7 +2878,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-17T19:05:37.239927"
+      "last_seen_at": "2026-12-18T19:05:58.256159"
     },
     {
       "id": 1206608,
@@ -1750,7 +2935,7 @@
       ],
       "posted_at": "2026-12-14T10:11:39",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1206299,
@@ -1807,7 +2992,7 @@
       ],
       "posted_at": "2026-12-14T10:11:39",
       "first_seen_at": "2026-12-14T19:06:28.094159",
-      "last_seen_at": "2026-12-17T19:06:46.739666"
+      "last_seen_at": "2026-12-18T19:08:00.558903"
     },
     {
       "id": 1206611,
@@ -1860,7 +3045,7 @@
       ],
       "posted_at": "2026-12-14T10:08:31",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1206300,
@@ -1913,60 +3098,7 @@
       ],
       "posted_at": "2026-12-14T10:08:31",
       "first_seen_at": "2026-12-14T19:06:28.094159",
-      "last_seen_at": "2026-12-17T19:06:46.739666"
-    },
-    {
-      "id": 1207011,
-      "title": "2027届医药信息沟通专员-镇痛麻醉-河源",
-      "company": "恒瑞医药",
-      "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hengrui/148744#/job/9e39c586-24df-4f39-8449-12dc0b810a68",
-      "status": "open",
-      "cities": [
-        "河源"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "河源"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "2027届医药信息沟通专员-镇痛麻醉-河源",
-      "major_requirement": "本科及以上学历，医药类、生物化工类、医药市场营销类相关专业优先考虑；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-14T07:50:51",
-      "first_seen_at": "2026-12-14T19:39:28.653154",
-      "last_seen_at": "2026-12-17T19:37:53.326138"
+      "last_seen_at": "2026-12-18T19:08:00.558903"
     },
     {
       "id": 1207475,
@@ -2021,7 +3153,7 @@
       ],
       "posted_at": "2026-12-14T07:23:05",
       "first_seen_at": "2026-12-14T20:43:02.482132",
-      "last_seen_at": "2026-12-17T20:40:04.415874"
+      "last_seen_at": "2026-12-18T20:40:50.403592"
     },
     {
       "id": 1208302,
@@ -2086,7 +3218,7 @@
       ],
       "posted_at": "2026-12-14T06:36:00",
       "first_seen_at": "2026-12-14T22:10:21.880247",
-      "last_seen_at": "2026-12-17T22:00:23.386404"
+      "last_seen_at": "2026-12-18T22:11:12.423751"
     },
     {
       "id": 1207855,
@@ -2139,7 +3271,7 @@
       ],
       "posted_at": "2026-12-14T05:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1207693,
@@ -2193,7 +3325,7 @@
       ],
       "posted_at": "2026-12-14T02:01:07",
       "first_seen_at": "2026-12-14T21:00:20.831254",
-      "last_seen_at": "2026-12-17T20:52:19.673129"
+      "last_seen_at": "2026-12-18T21:02:22.901153"
     },
     {
       "id": 1208266,
@@ -2245,7 +3377,7 @@
       "skills": [],
       "posted_at": "2026-12-14T01:14:20",
       "first_seen_at": "2026-12-14T21:44:20.592141",
-      "last_seen_at": "2026-12-17T21:32:19.692534"
+      "last_seen_at": "2026-12-18T21:43:00.876174"
     },
     {
       "id": 1207869,
@@ -2293,7 +3425,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1205577,
@@ -2349,7 +3481,7 @@
       ],
       "posted_at": "2026-12-11T07:27:55",
       "first_seen_at": "2026-12-11T21:59:05.721820",
-      "last_seen_at": "2026-12-17T21:05:19.188874"
+      "last_seen_at": "2026-12-18T21:08:51.837581"
     },
     {
       "id": 1205305,
@@ -2409,7 +3541,7 @@
       ],
       "posted_at": "2026-12-11T01:24:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1205306,
@@ -2470,7 +3602,7 @@
       ],
       "posted_at": "2026-12-11T01:23:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1205307,
@@ -2529,7 +3661,7 @@
       ],
       "posted_at": "2026-12-11T01:20:39",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1204022,
@@ -2585,65 +3717,6 @@
       "last_seen_at": "2026-12-14T19:34:59.881746"
     },
     {
-      "id": 1206665,
-      "title": "校招-乐道顾问-宁德",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/index/position/7717925357525748010/detail",
-      "status": "open",
-      "cities": [
-        "宁德"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "宁德"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生，大专及以上学历；\n本岗位将邀请您提前参与带薪实习体验，快人一步，融入NIO，表现优异者可直发校招正式Offer！",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C2及以上驾照",
-        "驾驶技术熟练",
-        "数据分析能力",
-        "逻辑分析能力",
-        "沟通能力",
-        "谈判能力",
-        "自我管理及自我学习能力"
-      ],
-      "posted_at": "2026-12-10T22:16:48.618000",
-      "first_seen_at": "2026-12-14T19:21:04.217235",
-      "last_seen_at": "2026-12-17T19:20:21.832734"
-    },
-    {
       "id": 1206924,
       "title": "业务员",
       "company": "中牧（上海）粮油有限公司",
@@ -2697,7 +3770,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-14T19:29:11.411205",
-      "last_seen_at": "2026-12-17T19:28:32.679417"
+      "last_seen_at": "2026-12-18T19:29:11.396045"
     },
     {
       "id": 1206639,
@@ -2754,7 +3827,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1206323,
@@ -2813,7 +3886,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-14T19:07:39.129726",
-      "last_seen_at": "2026-12-17T19:07:03.767063"
+      "last_seen_at": "2026-12-18T19:06:53.655719"
     },
     {
       "id": 1205427,
@@ -2863,7 +3936,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1202858,
@@ -2917,7 +3990,7 @@
       ],
       "posted_at": "2026-12-10T08:05:47",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1205796,
@@ -2996,7 +4069,7 @@
       ],
       "posted_at": "2026-12-10T07:31:51",
       "first_seen_at": "2026-12-12T03:54:58.433746",
-      "last_seen_at": "2026-12-17T21:56:21.312978"
+      "last_seen_at": "2026-12-18T22:06:19.894032"
     },
     {
       "id": 1202573,
@@ -3053,7 +4126,7 @@
       ],
       "posted_at": "2026-12-10T06:57:59",
       "first_seen_at": "2026-12-10T20:46:13.358899",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1202188,
@@ -3105,7 +4178,7 @@
       "skills": [],
       "posted_at": "2026-12-10T06:44:54",
       "first_seen_at": "2026-12-10T20:05:37.990199",
-      "last_seen_at": "2026-12-17T19:44:02.559567"
+      "last_seen_at": "2026-12-18T19:46:22.729570"
     },
     {
       "id": 1203602,
@@ -3161,7 +4234,7 @@
       ],
       "posted_at": "2026-12-10T06:14:49",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-17T19:46:44.103290"
+      "last_seen_at": "2026-12-18T19:53:16.320408"
     },
     {
       "id": 1203601,
@@ -3218,7 +4291,7 @@
       ],
       "posted_at": "2026-12-10T06:14:49",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-17T19:46:44.103290"
+      "last_seen_at": "2026-12-18T19:53:16.320408"
     },
     {
       "id": 1202424,
@@ -3269,7 +4342,7 @@
       ],
       "posted_at": "2026-12-10T03:10:05",
       "first_seen_at": "2026-12-10T20:34:42.138038",
-      "last_seen_at": "2026-12-17T20:11:07.014024"
+      "last_seen_at": "2026-12-18T20:36:47.312325"
     },
     {
       "id": 1202766,
@@ -3323,7 +4396,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1201844,
@@ -3389,7 +4462,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:22:57.650418",
-      "last_seen_at": "2026-12-17T19:16:40.063811"
+      "last_seen_at": "2026-12-18T19:17:07.245874"
     },
     {
       "id": 1201843,
@@ -3455,7 +4528,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:22:57.650418",
-      "last_seen_at": "2026-12-17T19:16:40.063811"
+      "last_seen_at": "2026-12-18T19:17:07.245874"
     },
     {
       "id": 1201842,
@@ -3521,7 +4594,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:22:57.650418",
-      "last_seen_at": "2026-12-17T19:16:40.063811"
+      "last_seen_at": "2026-12-18T19:17:07.245874"
     },
     {
       "id": 1201841,
@@ -3587,7 +4660,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:22:57.650418",
-      "last_seen_at": "2026-12-17T19:16:40.063811"
+      "last_seen_at": "2026-12-18T19:17:07.245874"
     },
     {
       "id": 1201840,
@@ -3653,7 +4726,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:22:57.650418",
-      "last_seen_at": "2026-12-17T19:16:40.063811"
+      "last_seen_at": "2026-12-18T19:17:07.245874"
     },
     {
       "id": 1198746,
@@ -3781,7 +4854,7 @@
       ],
       "posted_at": "2026-12-09T12:28:31",
       "first_seen_at": "2026-12-09T19:00:58.533131",
-      "last_seen_at": "2026-12-17T19:01:03.049807"
+      "last_seen_at": "2026-12-18T19:01:02.042535"
     },
     {
       "id": 1198747,
@@ -3927,7 +5000,7 @@
       ],
       "posted_at": "2026-12-09T12:24:56",
       "first_seen_at": "2026-12-09T19:00:58.533131",
-      "last_seen_at": "2026-12-17T19:01:03.049807"
+      "last_seen_at": "2026-12-18T19:01:02.042535"
     },
     {
       "id": 1201073,
@@ -3980,7 +5053,7 @@
       ],
       "posted_at": "2026-12-09T11:13:39",
       "first_seen_at": "2026-12-09T21:21:57.245498",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1200833,
@@ -4026,7 +5099,7 @@
       "skills": [],
       "posted_at": "2026-12-09T10:09:20",
       "first_seen_at": "2026-12-09T21:07:12.080913",
-      "last_seen_at": "2026-12-17T20:06:34.838795"
+      "last_seen_at": "2026-12-18T20:10:54.963958"
     },
     {
       "id": 1210920,
@@ -4077,7 +5150,7 @@
       "skills": [],
       "posted_at": "2026-12-09T09:15:02",
       "first_seen_at": "2026-12-15T22:24:44.233959",
-      "last_seen_at": "2026-12-17T22:18:31.120874"
+      "last_seen_at": "2026-12-18T22:26:24.782547"
     },
     {
       "id": 1201274,
@@ -4133,7 +5206,7 @@
       ],
       "posted_at": "2026-12-09T07:13:05",
       "first_seen_at": "2026-12-09T21:48:58.685412",
-      "last_seen_at": "2026-12-17T21:20:18.968630"
+      "last_seen_at": "2026-12-18T21:30:23.079155"
     },
     {
       "id": 1201074,
@@ -4195,7 +5268,7 @@
       ],
       "posted_at": "2026-12-09T06:08:37",
       "first_seen_at": "2026-12-09T21:21:57.245498",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
+      "last_seen_at": "2026-12-18T20:22:53.329026"
     },
     {
       "id": 1200720,
@@ -4254,7 +5327,7 @@
       ],
       "posted_at": "2026-12-09T06:04:01",
       "first_seen_at": "2026-12-09T21:01:25.617541",
-      "last_seen_at": "2026-12-17T20:11:07.014024"
+      "last_seen_at": "2026-12-18T20:36:47.312325"
     },
     {
       "id": 1200863,
@@ -4312,7 +5385,7 @@
       ],
       "posted_at": "2026-12-09T04:23:38",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1200866,
@@ -4374,7 +5447,7 @@
       ],
       "posted_at": "2026-12-09T04:18:53",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1200869,
@@ -4433,7 +5506,7 @@
       ],
       "posted_at": "2026-12-09T03:35:44",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1201301,
@@ -4489,7 +5562,7 @@
       ],
       "posted_at": "2026-12-09T02:16:26",
       "first_seen_at": "2026-12-09T21:52:35.735207",
-      "last_seen_at": "2026-12-17T21:26:47.214173"
+      "last_seen_at": "2026-12-18T21:37:39.756978"
     },
     {
       "id": 1199483,
@@ -4534,7 +5607,7 @@
       ],
       "posted_at": "2026-12-09T01:09:28",
       "first_seen_at": "2026-12-09T19:35:17.389378",
-      "last_seen_at": "2026-12-17T19:24:36.855409"
+      "last_seen_at": "2026-12-18T19:25:18.258576"
     },
     {
       "id": 1199223,
@@ -4579,7 +5652,7 @@
       ],
       "posted_at": "2026-12-09T01:09:28",
       "first_seen_at": "2026-12-09T19:27:01.980134",
-      "last_seen_at": "2026-12-17T19:19:58.526257"
+      "last_seen_at": "2026-12-18T19:20:14.748878"
     },
     {
       "id": 1199944,
@@ -4712,7 +5785,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:01:20.832404",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1198928,
@@ -4771,7 +5844,7 @@
       ],
       "posted_at": "2026-12-08T13:08:37",
       "first_seen_at": "2026-12-09T19:09:45.431805",
-      "last_seen_at": "2026-12-17T19:09:45.364846"
+      "last_seen_at": "2026-12-18T19:10:30.701404"
     },
     {
       "id": 1198806,
@@ -4832,7 +5905,7 @@
       ],
       "posted_at": "2026-12-08T13:08:37",
       "first_seen_at": "2026-12-09T19:05:10.186556",
-      "last_seen_at": "2026-12-17T19:03:46.124512"
+      "last_seen_at": "2026-12-18T19:04:25.390395"
     },
     {
       "id": 1197692,
@@ -4895,7 +5968,7 @@
       ],
       "posted_at": "2026-12-08T13:08:37",
       "first_seen_at": "2026-12-08T20:15:17.536850",
-      "last_seen_at": "2026-12-17T20:35:47.671112"
+      "last_seen_at": "2026-12-18T20:35:49.567909"
     },
     {
       "id": 1197253,
@@ -4954,7 +6027,7 @@
       ],
       "posted_at": "2026-12-08T09:31:45",
       "first_seen_at": "2026-12-08T19:40:54.178476",
-      "last_seen_at": "2026-12-17T19:26:22.351106"
+      "last_seen_at": "2026-12-18T19:27:03.353827"
     },
     {
       "id": 1197896,
@@ -5007,7 +6080,7 @@
       ],
       "posted_at": "2026-12-08T06:23:53",
       "first_seen_at": "2026-12-08T20:22:36.391985",
-      "last_seen_at": "2026-12-17T21:30:46.303332"
+      "last_seen_at": "2026-12-18T21:40:55.822166"
     },
     {
       "id": 1197897,
@@ -5060,7 +6133,7 @@
       ],
       "posted_at": "2026-12-08T06:08:33",
       "first_seen_at": "2026-12-08T20:22:36.391985",
-      "last_seen_at": "2026-12-17T21:30:46.303332"
+      "last_seen_at": "2026-12-18T21:40:55.822166"
     },
     {
       "id": 1199718,
@@ -5120,7 +6193,7 @@
       ],
       "posted_at": "2026-12-08T06:05:45",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-17T22:12:22.587921"
+      "last_seen_at": "2026-12-18T22:20:39.912675"
     },
     {
       "id": 1196541,
@@ -5193,7 +6266,7 @@
       ],
       "posted_at": "2026-12-08T02:51:40",
       "first_seen_at": "2026-12-08T19:09:38.301234",
-      "last_seen_at": "2026-12-17T19:08:40.845823"
+      "last_seen_at": "2026-12-18T19:14:39.573828"
     },
     {
       "id": 1198404,
@@ -5247,7 +6320,7 @@
       ],
       "posted_at": "2026-12-08T02:47:55",
       "first_seen_at": "2026-12-08T20:50:25.125353",
-      "last_seen_at": "2026-12-17T20:56:53.302189"
+      "last_seen_at": "2026-12-18T21:00:58.861966"
     },
     {
       "id": 1197180,
@@ -5304,7 +6377,7 @@
       ],
       "posted_at": "2026-12-08T02:33:55",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-17T19:22:40.307064"
+      "last_seen_at": "2026-12-18T19:23:19.280877"
     },
     {
       "id": 1197179,
@@ -5361,7 +6434,7 @@
       ],
       "posted_at": "2026-12-08T02:33:55",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-17T19:22:40.307064"
+      "last_seen_at": "2026-12-18T19:23:19.280877"
     },
     {
       "id": 1196554,
@@ -5417,7 +6490,7 @@
       ],
       "posted_at": "2026-12-08T01:19:02",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-17T19:08:36.070496"
+      "last_seen_at": "2026-12-18T19:09:16.662463"
     },
     {
       "id": 1196569,
@@ -5472,7 +6545,7 @@
       ],
       "posted_at": "2026-12-08T01:17:18",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-17T19:08:36.070496"
+      "last_seen_at": "2026-12-18T19:09:16.662463"
     },
     {
       "id": 1196553,
@@ -5546,7 +6619,7 @@
       ],
       "posted_at": "2026-12-08T01:16:00",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-17T19:08:36.070496"
+      "last_seen_at": "2026-12-18T19:09:16.662463"
     },
     {
       "id": 1199676,
@@ -5618,7 +6691,7 @@
       ],
       "posted_at": "2026-12-08T00:22:20",
       "first_seen_at": "2026-12-09T19:44:44.700683",
-      "last_seen_at": "2026-12-17T22:16:37.314770"
+      "last_seen_at": "2026-12-18T22:24:19.701418"
     },
     {
       "id": 1198159,
@@ -5665,7 +6738,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1198095,
@@ -5714,7 +6787,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1197432,
@@ -5850,7 +6923,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1197423,
@@ -5982,7 +7055,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1197422,
@@ -6115,7 +7188,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1197207,
@@ -6172,7 +7245,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:35:37.356029",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1197020,
@@ -6228,7 +7301,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:35.272656",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1196568,
@@ -6285,7 +7358,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-17T19:08:36.070496"
+      "last_seen_at": "2026-12-18T19:09:16.662463"
     },
     {
       "id": 1196513,
@@ -6347,7 +7420,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:27.850635",
-      "last_seen_at": "2026-12-17T19:06:51.171197"
+      "last_seen_at": "2026-12-18T19:06:35.819575"
     },
     {
       "id": 1198146,
@@ -6396,7 +7469,7 @@
       ],
       "posted_at": "2026-12-07T10:19:29",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1195838,
@@ -6453,7 +7526,7 @@
       ],
       "posted_at": "2026-12-07T08:40:09",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1195206,
@@ -6517,7 +7590,7 @@
       ],
       "posted_at": "2026-12-07T04:54:46",
       "first_seen_at": "2026-12-07T20:05:29.306743",
-      "last_seen_at": "2026-12-16T19:23:53.560259"
+      "last_seen_at": "2026-12-18T19:23:58.924348"
     },
     {
       "id": 1197634,
@@ -6612,7 +7685,7 @@
       ],
       "posted_at": "2026-12-07T03:16:37",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1190065,
@@ -6667,7 +7740,7 @@
       ],
       "posted_at": "2026-12-07T00:00:00",
       "first_seen_at": "2026-12-03T18:37:07.235420",
-      "last_seen_at": "2026-12-17T20:48:32.812677"
+      "last_seen_at": "2026-12-18T20:54:24.111673"
     },
     {
       "id": 1198542,
@@ -6710,7 +7783,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-08T20:37:43.436604",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1198541,
@@ -6753,7 +7826,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-08T20:37:43.436604",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1195818,
@@ -6822,7 +7895,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1195648,
@@ -6875,7 +7948,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:43:35.776311",
-      "last_seen_at": "2026-12-17T21:03:04.014095"
+      "last_seen_at": "2026-12-18T21:10:24.068904"
     },
     {
       "id": 1194864,
@@ -6936,7 +8009,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-17T19:18:57.421444"
+      "last_seen_at": "2026-12-18T19:27:01.491894"
     },
     {
       "id": 1194862,
@@ -6997,7 +8070,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-17T19:18:57.421444"
+      "last_seen_at": "2026-12-18T19:27:01.491894"
     },
     {
       "id": 1194861,
@@ -7058,7 +8131,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-17T19:18:57.421444"
+      "last_seen_at": "2026-12-18T19:27:01.491894"
     },
     {
       "id": 1194860,
@@ -7116,7 +8189,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-17T19:18:57.421444"
+      "last_seen_at": "2026-12-18T19:27:01.491894"
     },
     {
       "id": 1195987,
@@ -7168,7 +8241,7 @@
       ],
       "posted_at": "2026-12-05T12:40:43",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1193794,
@@ -7228,7 +8301,7 @@
       ],
       "posted_at": "2026-12-05T11:17:16",
       "first_seen_at": "2026-12-05T19:11:38.607151",
-      "last_seen_at": "2026-12-17T19:28:08.762678"
+      "last_seen_at": "2026-12-18T19:12:47.081820"
     },
     {
       "id": 1193848,
@@ -7278,7 +8351,7 @@
       "skills": [],
       "posted_at": "2026-12-05T07:38:59",
       "first_seen_at": "2026-12-05T19:29:15.253477",
-      "last_seen_at": "2026-12-17T19:01:58.199143"
+      "last_seen_at": "2026-12-18T19:01:57.010586"
     },
     {
       "id": 1193376,
@@ -7375,7 +8448,7 @@
       ],
       "posted_at": "2026-12-04T09:41:05",
       "first_seen_at": "2026-12-04T21:49:52.244996",
-      "last_seen_at": "2026-12-17T22:08:39.907423"
+      "last_seen_at": "2026-12-18T22:18:31.408191"
     },
     {
       "id": 1193371,
@@ -7469,7 +8542,7 @@
       ],
       "posted_at": "2026-12-04T07:51:56",
       "first_seen_at": "2026-12-04T22:04:23.240758",
-      "last_seen_at": "2026-12-17T22:18:31.120874"
+      "last_seen_at": "2026-12-18T22:26:24.782547"
     },
     {
       "id": 1193366,
@@ -7577,7 +8650,7 @@
       ],
       "posted_at": "2026-12-04T03:01:30",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1193423,
@@ -7631,7 +8704,7 @@
       ],
       "posted_at": "2026-12-04T02:20:12",
       "first_seen_at": "2026-12-04T21:22:30.719272",
-      "last_seen_at": "2026-12-17T21:44:40.924351"
+      "last_seen_at": "2026-12-18T21:56:25.849613"
     },
     {
       "id": 1191822,
@@ -7687,7 +8760,7 @@
       ],
       "posted_at": "2026-12-04T01:49:26.384000",
       "first_seen_at": "2026-12-04T19:08:29.138917",
-      "last_seen_at": "2026-12-17T19:05:41.321385"
+      "last_seen_at": "2026-12-18T19:07:17.849694"
     },
     {
       "id": 1191813,
@@ -7745,7 +8818,7 @@
       ],
       "posted_at": "2026-12-04T01:49:26.384000",
       "first_seen_at": "2026-12-04T19:08:18.764925",
-      "last_seen_at": "2026-12-17T19:05:30.301163"
+      "last_seen_at": "2026-12-18T19:07:02.852386"
     },
     {
       "id": 1191821,
@@ -7794,7 +8867,7 @@
       ],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-17T19:07:02.621968"
+      "last_seen_at": "2026-12-18T19:06:52.025488"
     },
     {
       "id": 1192410,
@@ -7853,7 +8926,7 @@
       ],
       "posted_at": "2026-12-04T00:44:52.046000",
       "first_seen_at": "2026-12-04T19:50:25.113551",
-      "last_seen_at": "2026-12-17T19:33:19.761820"
+      "last_seen_at": "2026-12-18T19:36:19.274742"
     },
     {
       "id": 1192401,
@@ -7912,247 +8985,7 @@
       ],
       "posted_at": "2026-12-04T00:44:52.046000",
       "first_seen_at": "2026-12-04T19:50:10.947744",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
-    },
-    {
-      "id": 1192203,
-      "title": "校招正式-蔚来顾问（25/26可投）-苍南",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7715277506912078107/detail",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招正式-蔚来顾问（25/26可投）-苍南\n2025-2026往届毕业生，大专及以上学历；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C2及以上驾照",
-        "数据分析能力",
-        "逻辑分析能力",
-        "用户需求洞察与需求拆解能力",
-        "沟通和说服能力"
-      ],
-      "posted_at": "2026-12-03T18:59:52.080000",
-      "first_seen_at": "2026-12-04T19:35:26.715836",
-      "last_seen_at": "2026-12-17T19:22:59.401181"
-    },
-    {
-      "id": 1192161,
-      "title": "校招正式-蔚来顾问（25/26可投）-苍南",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7715277506912078107/detail",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招正式-蔚来顾问（25/26可投）-苍南\n2025-2026往届毕业生，大专及以上学历；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C2及以上驾照",
-        "驾驶技术熟练",
-        "数据分析能力",
-        "逻辑分析能力",
-        "用户需求洞察与需求拆解能力",
-        "挖掘用户的潜在需求",
-        "沟通和说服能力"
-      ],
-      "posted_at": "2026-12-03T18:59:52.080000",
-      "first_seen_at": "2026-12-04T19:33:08.633062",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
-    },
-    {
-      "id": 1192204,
-      "title": "校招正式-蔚来顾问（25/26可投）-平阳",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7715276637860808979/detail",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招正式-蔚来顾问（25/26可投）-平阳\n2025-2026往届毕业生，大专及以上学历；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C2及以上驾照",
-        "驾驶技术熟练",
-        "数据分析能力",
-        "逻辑分析能力",
-        "用户需求洞察与需求拆解能力",
-        "挖掘用户的潜在需求",
-        "沟通和说服能力",
-        "自我管理及自我学习能力"
-      ],
-      "posted_at": "2026-12-03T18:58:40.238000",
-      "first_seen_at": "2026-12-04T19:35:26.715836",
-      "last_seen_at": "2026-12-17T19:22:59.401181"
-    },
-    {
-      "id": 1192162,
-      "title": "校招正式-蔚来顾问（25/26可投）-平阳",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7715276637860808979/detail",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招正式-蔚来顾问（25/26可投）-平阳\n2025-2026往届毕业生，大专及以上学历；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C2及以上驾照",
-        "驾驶技术熟练",
-        "数据分析能力",
-        "逻辑分析能力",
-        "用户需求洞察与需求拆解能力",
-        "挖掘用户的潜在需求",
-        "沟通和说服能力",
-        "自我管理及自我学习能力"
-      ],
-      "posted_at": "2026-12-03T18:58:40.238000",
-      "first_seen_at": "2026-12-04T19:33:08.633062",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
+      "last_seen_at": "2026-12-18T19:35:56.310507"
     },
     {
       "id": 1194002,
@@ -8206,7 +9039,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-05T21:25:03.237426",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1192722,
@@ -8264,7 +9097,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1192715,
@@ -8322,7 +9155,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1192461,
@@ -8455,7 +9288,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:01:21.227720",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1192151,
@@ -8506,7 +9339,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:33.037336",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1192150,
@@ -8559,7 +9392,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:33.037336",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1192148,
@@ -8612,7 +9445,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:33.037336",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1192110,
@@ -8663,7 +9496,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:29:28.440165",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1192109,
@@ -8714,7 +9547,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:29:28.440165",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1191774,
@@ -8765,7 +9598,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:07:52.184304",
-      "last_seen_at": "2026-12-17T19:05:48.169724"
+      "last_seen_at": "2026-12-18T19:06:23.530725"
     },
     {
       "id": 1188639,
@@ -8820,7 +9653,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1185646,
@@ -8875,7 +9708,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1185643,
@@ -8930,7 +9763,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1185642,
@@ -8982,7 +9815,7 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1191431,
@@ -9041,7 +9874,7 @@
       ],
       "posted_at": "2026-12-03T06:18:19",
       "first_seen_at": "2026-12-03T19:50:53.694987",
-      "last_seen_at": "2026-12-17T22:16:37.314770"
+      "last_seen_at": "2026-12-18T22:24:19.701418"
     },
     {
       "id": 1191432,
@@ -9100,7 +9933,7 @@
       ],
       "posted_at": "2026-12-03T06:17:31",
       "first_seen_at": "2026-12-03T19:50:53.694987",
-      "last_seen_at": "2026-12-17T22:16:37.314770"
+      "last_seen_at": "2026-12-18T22:24:19.701418"
     },
     {
       "id": 1191433,
@@ -9158,7 +9991,7 @@
       ],
       "posted_at": "2026-12-03T06:14:29",
       "first_seen_at": "2026-12-03T19:50:53.694987",
-      "last_seen_at": "2026-12-17T22:16:37.314770"
+      "last_seen_at": "2026-12-18T22:24:19.701418"
     },
     {
       "id": 1190998,
@@ -9217,7 +10050,7 @@
       ],
       "posted_at": "2026-12-03T06:09:58",
       "first_seen_at": "2026-12-03T19:11:55.518399",
-      "last_seen_at": "2026-12-17T20:58:49.486833"
+      "last_seen_at": "2026-12-18T21:03:32.784776"
     },
     {
       "id": 1190045,
@@ -9279,7 +10112,7 @@
       ],
       "posted_at": "2026-12-03T06:09:58",
       "first_seen_at": "2026-12-03T18:37:06.592511",
-      "last_seen_at": "2026-12-17T20:37:43.504913"
+      "last_seen_at": "2026-12-18T20:35:30.518115"
     },
     {
       "id": 1186505,
@@ -9337,7 +10170,7 @@
       ],
       "posted_at": "2026-12-03T06:09:58",
       "first_seen_at": "2026-12-03T16:49:57.742366",
-      "last_seen_at": "2026-12-17T19:16:50.520517"
+      "last_seen_at": "2026-12-18T19:17:21.983697"
     },
     {
       "id": 1188583,
@@ -9389,7 +10222,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1186582,
@@ -9444,7 +10277,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:51:56.623016",
-      "last_seen_at": "2026-12-17T20:00:30.156979"
+      "last_seen_at": "2026-12-18T19:34:19.509902"
     },
     {
       "id": 1184158,
@@ -9501,7 +10334,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:05:48.410254",
-      "last_seen_at": "2026-12-17T19:06:12.452805"
+      "last_seen_at": "2026-12-18T19:07:15.690911"
     },
     {
       "id": 1184153,
@@ -9565,7 +10398,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:05:37.985992",
-      "last_seen_at": "2026-12-17T19:06:10.376552"
+      "last_seen_at": "2026-12-18T19:07:13.137907"
     },
     {
       "id": 1183911,
@@ -9618,7 +10451,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:02:29.007451",
-      "last_seen_at": "2026-12-17T19:07:07.525832"
+      "last_seen_at": "2026-12-18T19:06:55.236074"
     },
     {
       "id": 1183847,
@@ -9668,7 +10501,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:01:53.025444",
-      "last_seen_at": "2026-12-17T19:01:05.884240"
+      "last_seen_at": "2026-12-18T19:01:06.172961"
     },
     {
       "id": 1188916,
@@ -9717,7 +10550,7 @@
       ],
       "posted_at": "2026-12-02T10:55:13",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188912,
@@ -9768,7 +10601,7 @@
       ],
       "posted_at": "2026-12-02T10:22:49",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188911,
@@ -9819,7 +10652,7 @@
       ],
       "posted_at": "2026-12-02T10:18:49",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188910,
@@ -9869,7 +10702,7 @@
       ],
       "posted_at": "2026-12-02T10:12:30",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1191617,
@@ -9918,7 +10751,7 @@
       ],
       "posted_at": "2026-12-02T08:59:33",
       "first_seen_at": "2026-12-03T20:13:57.782867",
-      "last_seen_at": "2026-12-17T19:11:14.392926"
+      "last_seen_at": "2026-12-18T19:11:21.197566"
     },
     {
       "id": 1190303,
@@ -9965,7 +10798,7 @@
       ],
       "posted_at": "2026-12-02T08:57:32",
       "first_seen_at": "2026-12-03T18:46:52.845569",
-      "last_seen_at": "2026-12-17T20:29:54.299181"
+      "last_seen_at": "2026-12-18T20:33:56.981644"
     },
     {
       "id": 1188597,
@@ -10012,7 +10845,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188556,
@@ -10058,7 +10891,7 @@
       ],
       "posted_at": "2026-12-02T05:08:05",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188557,
@@ -10100,7 +10933,7 @@
       "skills": [],
       "posted_at": "2026-12-02T05:05:56",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188558,
@@ -10146,7 +10979,7 @@
       ],
       "posted_at": "2026-12-02T05:01:48",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1191003,
@@ -10204,7 +11037,7 @@
       ],
       "posted_at": "2026-12-02T01:39:09",
       "first_seen_at": "2026-12-03T19:11:55.518399",
-      "last_seen_at": "2026-12-17T20:58:49.486833"
+      "last_seen_at": "2026-12-18T21:03:32.784776"
     },
     {
       "id": 1190050,
@@ -10263,7 +11096,7 @@
       ],
       "posted_at": "2026-12-02T01:39:09",
       "first_seen_at": "2026-12-03T18:37:06.592511",
-      "last_seen_at": "2026-12-17T20:37:43.504913"
+      "last_seen_at": "2026-12-18T20:35:30.518115"
     },
     {
       "id": 1186509,
@@ -10321,7 +11154,7 @@
       ],
       "posted_at": "2026-12-02T01:39:09",
       "first_seen_at": "2026-12-03T16:49:57.742366",
-      "last_seen_at": "2026-12-17T19:16:50.520517"
+      "last_seen_at": "2026-12-18T19:17:21.983697"
     },
     {
       "id": 1187094,
@@ -10376,7 +11209,7 @@
       ],
       "posted_at": "2026-12-02T01:14:35",
       "first_seen_at": "2026-12-03T17:20:01.651966",
-      "last_seen_at": "2026-12-17T20:16:41.581448"
+      "last_seen_at": "2026-12-18T20:24:42.910119"
     },
     {
       "id": 1184918,
@@ -10425,7 +11258,7 @@
       ],
       "posted_at": "2026-12-02T00:59:39.289000",
       "first_seen_at": "2026-12-03T16:15:52.407888",
-      "last_seen_at": "2026-12-17T19:16:10.024398"
+      "last_seen_at": "2026-12-18T19:22:22.788829"
     },
     {
       "id": 1186202,
@@ -10485,7 +11318,7 @@
       ],
       "posted_at": "2026-12-01T18:32:15.521000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-17T19:24:28.609761"
+      "last_seen_at": "2026-12-18T19:27:09.954985"
     },
     {
       "id": 1188136,
@@ -10534,7 +11367,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1186130,
@@ -10581,7 +11414,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:35:14.692047",
-      "last_seen_at": "2026-12-17T19:23:27.320753"
+      "last_seen_at": "2026-12-18T19:24:40.495434"
     },
     {
       "id": 1185947,
@@ -10626,7 +11459,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:32:26.083310",
-      "last_seen_at": "2026-12-17T19:21:03.482179"
+      "last_seen_at": "2026-12-18T19:22:16.118167"
     },
     {
       "id": 1190372,
@@ -10679,7 +11512,7 @@
       ],
       "posted_at": "2026-12-01T11:13:27",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1186614,
@@ -10733,7 +11566,7 @@
       ],
       "posted_at": "2026-12-01T07:35:30",
       "first_seen_at": "2026-12-03T16:54:28.276010",
-      "last_seen_at": "2026-12-17T20:04:21.987959"
+      "last_seen_at": "2026-12-18T20:12:57.951947"
     },
     {
       "id": 1186311,
@@ -10790,1034 +11623,7 @@
       ],
       "posted_at": "2026-12-01T07:27:31",
       "first_seen_at": "2026-12-03T16:42:30.247129",
-      "last_seen_at": "2026-12-17T19:25:28.312396"
-    },
-    {
-      "id": 1184179,
-      "title": "27届校招-销售业务岗",
-      "company": "广州医药股份有限公司",
-      "brand": "广州医药",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://gzmpc.hotjob.cn/wt/GZMPC/web/index?brandCode=1&recruitType=1#postId=261801",
-      "status": "open",
-      "cities": [
-        "广州",
-        "韶关",
-        "深圳",
-        "珠海",
-        "汕头",
-        "潮州",
-        "佛山",
-        "中山",
-        "江门",
-        "湛江",
-        "茂名",
-        "肇庆",
-        "惠州",
-        "汕尾",
-        "河源",
-        "清远",
-        "东莞",
-        "揭阳",
-        "梅州",
-        "阳江"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "韶关"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "汕头"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "潮州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "佛山"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "中山"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "江门"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "湛江"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "茂名"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "肇庆"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "惠州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "汕尾"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "河源"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "清远"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "东莞"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "揭阳"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "梅州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "阳江"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "国际经济与贸易",
-        "化学类",
-        "化学",
-        "医学",
-        "药学类",
-        "药学",
-        "市场营销"
-      ],
-      "graduation_requirement": "27届校招-销售业务岗",
-      "major_requirement": "药学类、医学类、生物类、化学类、市场营销、国际经济与贸易等相关专业；\n药学、医学、生物、化学、市场营销、国际经济与贸易等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达",
-        "人际交往",
-        "计划与执行能力"
-      ],
-      "posted_at": "2026-12-01T07:10:00",
-      "first_seen_at": "2026-12-03T16:05:59.164098",
-      "last_seen_at": "2026-12-17T19:08:58.310395"
-    },
-    {
-      "id": 1190631,
-      "title": "27校招—课程顾问",
-      "company": "好未来",
-      "brand": "好未来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/364911eb-6b60-49f0-924c-9b31b12bf26f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "教培销售",
-      "category_l3": "课程顾问",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": 3,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "教育学",
-        "管理科学与工程类",
-        "市场营销"
-      ],
-      "graduation_requirement": "27校招—课程顾问\n26届、27届应届生，或者毕业3年内有课程销售运营、课程顾问、客户服务或教育行业相关经验，特别是有少儿英语、早教、素质类课程销售经验者优先。",
-      "major_requirement": "本科及以上学历，专业不限，市场营销、教育学、管理类等相关专业优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "26届、27届应届生，或者毕业3年内有课程销售运营、课程顾问、客户服务或教育行业相关经验，特别是有少儿英语、早教、素质类课程销售经验者优先。",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10,
-      "salary_max": 15,
-      "skills": [
-        "沟通表达能力",
-        "电话、微信、面谈等线上线下方式维护客户关系",
-        "基础的数据分析能力",
-        "渠道拓展意识"
-      ],
-      "posted_at": "2026-12-01T04:09:41",
-      "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-17T20:20:43.407321"
-    },
-    {
-      "id": 1191072,
-      "title": "营销管培生（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=77f7c77b-d973-4e71-97ec-9a1f13bc360f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "商务专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "金融学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，工科、金融专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "书面和沟通表达能力"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-17T21:54:20.511919"
-    },
-    {
-      "id": 1191070,
-      "title": "大客户专员（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=93862af9-d315-4ec7-89f6-3e74fd522065",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "大客户代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "专业不限优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "市场调研",
-        "客户开发",
-        "商务沟通",
-        "方案呈现",
-        "销售过程管理能力",
-        "常用办公及数据分析工具"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-17T21:54:20.511919"
-    },
-    {
-      "id": 1191067,
-      "title": "国际营销专员（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=6195b681-8a89-41b4-814e-9c99f92ae6a8",
-      "status": "open",
-      "cities": [
-        "北京",
-        "益阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "益阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "外贸销售",
-      "category_l3": "海外销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "金融学类",
-        "国际经济与贸易",
-        "英语",
-        "俄语",
-        "泰语",
-        "越南语",
-        "气象技术与工程",
-        "电气类",
-        "市场营销"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上；市场营销、国际经济与贸易、外语（英语/俄语/泰语/越南语等）、理工科（新能源、电气、气象、流体等）、金融等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "市场调研",
-        "客户开发",
-        "商务沟通能力",
-        "Office",
-        "常用数据分析工具",
-        "新能源/风资源专业基础",
-        "金融财务基础知识",
-        "英语可作为工作语言"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-17T21:54:20.511919"
-    },
-    {
-      "id": 1191045,
-      "title": "营销管培生（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sany.zhiye.com/campus/detail?jobAdId=77f7c77b-d973-4e71-97ec-9a1f13bc360f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "商务专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "金融学类",
-        "金融学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，工科、金融专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "书面和沟通表达能力"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-17T21:50:20.949923"
-    },
-    {
-      "id": 1191041,
-      "title": "大客户专员（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sany.zhiye.com/campus/detail?jobAdId=93862af9-d315-4ec7-89f6-3e74fd522065",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "大客户代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "专业不限优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "市场调研",
-        "客户开发",
-        "商务沟通",
-        "方案呈现",
-        "销售过程管理能力",
-        "常用办公及数据分析工具"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-17T21:50:20.949923"
-    },
-    {
-      "id": 1185972,
-      "title": "销售代表（应届生）",
-      "company": "北京航天世景信息技术有限公司",
-      "brand": "北京航天世景信息技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20nmFd28gGQN1ZgVIk2v6MlU.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229481319728418810",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "销售专员",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "测绘类",
-        "遥感科学与技术"
-      ],
-      "graduation_requirement": "硕士及以上学历应届毕业生",
-      "major_requirement": "遥感、测绘、地信相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 15000,
-      "skills": [
-        "遥感数据及行业应用基础专业知识",
-        "沟通协调能力",
-        "文字表达与汇报能力",
-        "AI"
-      ],
-      "posted_at": "2026-12-01T01:47:51",
-      "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-17T19:21:23.406983"
-    },
-    {
-      "id": 1180418,
-      "title": "TOB销售助理(J10027)",
-      "company": "广州虹科电子科技有限公司",
-      "brand": "广州虹科电子科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229384404126928888",
-      "status": "open",
-      "cities": [
-        "上海",
-        "苏州",
-        "广州",
-        "成都",
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        },
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "销售助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "工商管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科学历及以上，专业不限，工商管理、企业管理等经管类、理工类专业优先，对2B销售有强烈的兴趣和发展意愿。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 11000,
-      "skills": [
-        "英语沟通及书面表达能力"
-      ],
-      "posted_at": "2026-12-01T00:00:00",
-      "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1180417,
-      "title": "TOB客户经理(J10025)",
-      "company": "广州虹科电子科技有限公司",
-      "brand": "广州虹科电子科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229385921626116090",
-      "status": "open",
-      "cities": [
-        "北京",
-        "上海",
-        "苏州",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "客户经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "管理类、理工类等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9000,
-      "salary_max": 15000,
-      "skills": [
-        "沟通能力",
-        "英语水平",
-        "CRM系统"
-      ],
-      "posted_at": "2026-12-01T00:00:00",
-      "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1186238,
-      "title": "渠道销售岗",
-      "company": "北电数智",
-      "brand": "北电数智",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7714233178109561139/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "渠道销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "计算机类",
-        "工商管理",
-        "市场营销"
-      ],
-      "graduation_requirement": "2027届本科及以上应届毕业生，专业不限；工商管理、市场营销、经济学、计算机等相关专业优先。",
-      "major_requirement": "专业不限；工商管理、市场营销、经济学、计算机等相关专业优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基本的商业判断力",
-        "沟通有说服力",
-        "协调有分寸"
-      ],
-      "posted_at": "2026-11-30T23:25:48.499000",
-      "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-17T19:24:28.609761"
-    },
-    {
-      "id": 1186240,
-      "title": "区域销售岗",
-      "company": "北电数智",
-      "brand": "北电数智",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7714231048682916150/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "大客户代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "计算机类",
-        "工商管理",
-        "市场营销",
-        "公共管理类"
-      ],
-      "graduation_requirement": "2027届本科及以上应届毕业生，专业不限；工商管理、市场营销、经济学、公共管理、计算机等相关专业优先。",
-      "major_requirement": "专业不限；工商管理、市场营销、经济学、公共管理、计算机等相关专业优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T23:19:19.257000",
-      "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-17T19:24:28.609761"
-    },
-    {
-      "id": 1186543,
-      "title": "【27届校招】海外精品运营培训生",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7714178876301805843/detail",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "业务跟单",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "市场营销",
-        "供应链管理"
-      ],
-      "graduation_requirement": "【27届校招】海外精品运营培训生\n身份口径：2027 届本科及以上应届毕业生",
-      "major_requirement": "市场营销、国际贸易、供应链管理类专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语可作为工作语言（书面撰写与商务口头沟通均能独立完成）",
-        "Excel",
-        "数据统计与透视分析",
-        "国际贸易基本流程（报价方式、贸易术语、报关与海运节点、单证种类）",
-        "供需逻辑判断能力",
-        "结构化信息整合能力"
-      ],
-      "posted_at": "2026-11-30T19:58:22.114000",
-      "first_seen_at": "2026-12-03T16:50:58.517172",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
-    },
-    {
-      "id": 1183084,
-      "title": "27届H业务线校招-精品班学部-课程顾问",
-      "company": "高途",
-      "brand": "高途",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/ceec6a9bcd7c73543a17672e54fbb2bf73ff7145075470922f3b1b5925caee19.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bjhl/102145#/job/7e6713ac-1fa4-4584-87b4-12267f93b204",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "教培销售",
-      "category_l3": "课程顾问",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": "27届H业务线校招-精品班学部-课程顾问",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T16:38:28",
-      "first_seen_at": "2026-11-30T21:31:22.391825",
-      "last_seen_at": "2026-12-17T19:20:21.481564"
-    },
-    {
-      "id": 1188711,
-      "title": "商务管培生（官方ETC）",
-      "company": "河南省视博电子股份有限公司",
-      "brand": "河南省视博电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229505352603799544",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "商务专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销"
-      ],
-      "graduation_requirement": "应届本科及以上学历，工商管理、市场营销、经济类相关专业。",
-      "major_requirement": "应届本科及以上学历，工商管理、市场营销、经济类相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 10000,
-      "skills": [
-        "沟通协调与商务敏感度"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T19:28:38.161066"
     }
   ]
 }
